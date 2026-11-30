@@ -1,0 +1,207 @@
+1.5.11
+- Changed: Rebranded under Magnolia Aero.
+- Fixed: Minor Fixes
+
+1.5.10
+- Changed: "One thousand to go" comes after the ALTITUDE alert
+- Fixed: No turbulence call when the descent starts
+- Fixed: Minor Fixes
+
+1.5.9
+- Changed: The transition altitude is set automatically for departure and arrival
+- Fixed: Minor Fixes
+
+1.5.8
+- Added: (i) notes beside each setting: hover or click for what it does
+- Added: Settings > Display > Info tooltips turns the notes off
+- Changed: Settings sections are on the side rail, with a search
+- Fixed: Minor Fixes
+
+1.5.7
+- Fixed: Minor Fixes
+
+1.5.6
+- Changed: When the EFB can't be added, the plugin tries again for a minute before showing the error
+- Changed: The About page uses the plugin's own colours
+- Fixed: Minor Fixes
+
+1.5.5
+- Added: Settings > Crew > Cockpit flows, Checklists and briefings, and Callouts, each on its own. Set your own switches and keep the checklists and calls
+- Added: An About page with the credits, and a way to support the plugin
+- Changed: Voice callouts is now Crew voices, and Copilot flows is now Copilot
+- Fixed: Minor Fixes
+
+1.5.4
+- Added: A bar in the window when an old copy is still in the Falcon's plugins folder
+- Added: A new install in Resources\plugins takes its settings from the old copy in the Falcon's plugins folder
+- Changed: The plugin installs in X-Plane's Resources\plugins folder, where SkunkCrafts Updater finds it
+- Changed: Outside the Falcon 8X the plugin stays hidden: no window and no keyboard commands
+- Fixed: Minor Fixes
+
+1.5.3
+- Fixed: The EFB responds to taps in VR
+- Fixed: Minor Fixes
+
+1.5.2
+- Added: VR support: the window opens in the headset when X-Plane is in VR
+- Added: In VR, V1 and VR are entered on a number pad
+- Fixed: Minor Fixes
+
+1.5.1
+- Fixed: X-Plane's keys keep working when the window is hidden while you're typing in it
+- Fixed: The off-track bar comes down while diverting and near the arrival
+- Fixed: The destination check stays quiet on the departure
+- Fixed: The off-track and minimum fuel pauses bring time compression back to 1x, and it stays at 1x after the minimum fuel pause
+- Fixed: Minor Fixes
+
+1.5
+- Added: Settings > Flight > Off-track watch: your copilot flags when the aircraft is off the planned route or flying away from the destination, and pauses the sim if it keeps going
+- Added: Settings > Flight > Minimum fuel: the sim pauses when the fuel on board gets down to it
+- Added: Fuel on board compared with your SimBrief plan at each waypoint, with a bar in the window when it's 500 lb or more below plan
+- Added: Settings > Crew > Automatic ice protection: your copilot works the engine and wing anti-ice by the Falcon flight manual's icing rule
+- Added: The Falcon's TOLD speeds, once Aerobask's update shares them: V1, VR and V2 filled in, the flaps-up speed after takeoff and go-around, and VFR, VFT, VREF, VAPP and takeoff pitch on the Flight page
+- Changed: Your copilot sets the landing lights to pulse and the taxi light off at positive rate, and the landing lights to pulse descending through 18,000 ft
+- Changed: At the ramp, your copilot also switches off the no smoking sign and the engine anti-ice
+- Changed: Fuel quantity and Gross weight in the Cockpit preparation checklist are checked against your SimBrief plan
+- Fixed: The V1 and VR boxes take typing after using the Falcon's FMS keyboard
+- Fixed: Minor Fixes
+
+1.4.9
+- Added: Skip can be bound to a key or joystick button (FA8X Copilot: Skip)
+- Added: Settings > Flight > Pause on climb abort, to choose whether the sim pauses when a step climb is stopped
+- Changed: The Confirm button at the bottom of the window reads "Approach briefing" when that briefing is ready
+- Changed: In the compact window, the Confirm button shows the checklist's name instead of "Start"
+- Changed: Auto Step Climbs switches off after landing
+- Changed: After a turnaround, loading your next SimBrief plan clears the "Clear last flight (FMW POST FLIGHT)" step
+- Fixed: The Before start checklist and takeoff briefing are still offered if you start an engine before running them
+- Fixed: The reminder to enter V1 and VR comes even when the Cockpit preparation checklist was skipped
+- Fixed: The window's tab at the edge of the screen pulses when a checklist or briefing is ready
+- Fixed: The V1 and VR boxes come back after landing even if Settings > Crew > Copilot flows was off for the landing
+- Fixed: Minor Fixes
+
+1.4.8
+- Changed: Shorter messages and tooltips
+- Fixed: A wrong SimBrief ID shows "Invalid SimBrief ID"
+- Fixed: Step climbs stay on in cruise without a SimBrief plan loaded
+- Fixed: The first officer stays quiet while you watch a replay
+- Fixed: Divert finds a US airport by its three-letter code (LAX)
+- Fixed: AviTab goes dark with the EFB screen
+- Fixed: Minor Fixes
+
+1.4.7
+- Added: A notice when a new version of FA8X Copilot is available
+- Added: A notice to reload the aircraft after an aircraft update
+- Fixed: Any EFB button goes back from AviTab, with the EFB upright or on its side
+
+1.4.6
+- Fixed: The EFB mount shows behind the EFB
+- Fixed: The reload notice shows on the EFB
+
+1.4.5
+- Added: A notice saying why the EFB isn't showing, and what to do
+- Changed: Step climbs use climb mode (CLB) at every level
+
+1.4.4
+- Fixed: Step climbs stop at the level ATC cleared when they say to expect higher later ("climb FL380, expect FL400")
+- Fixed: Auto step climbs on a second flight or after a turnaround wait for the right time
+- Fixed: Arming step climbs with the key binding turns Optimum on
+- Fixed: Callouts and checklists carry on when you take off again with the after landing or securing checklist open
+- Fixed: ATC requests go through after one was cancelled
+- Fixed: Weather and ATIS keep updating for every airport
+- Fixed: Briefings read the weather right at airports whose code looks like weather (Singapore, Rome Ciampino, Brasilia)
+- Fixed: D-ATIS shows for the plan's airports after changing airports on the Weather page
+- Fixed: Landing lights change at 10,000 ft while the first officer is busy with another switch
+- Fixed: The compact window stays compact after a restart with the EFB in use
+- Fixed: The full window keeps its width after a restart
+- Fixed: The date beside the Zulu time is right all day
+- Fixed: Time compression goes back to 1x when the plugin is disabled
+- Fixed: Minor Fixes
+
+1.4.3
+- Added: Turnaround after the At Ramp checklist. Skips securing and goes back to cockpit preparation for the next flight, avionics on (Aerobask's turnaround procedure). Clear the previous flight data on the FMW POST FLIGHT page when asked
+- Added: AviTab on the EFB, if you have AviTab installed. Reload the Falcon once after updating
+- Changed: First officer turns the wing lights off after landing
+- Changed: Armed step climbs alone don't light the green dot on Profile
+- Fixed: Weather and the approach briefing treat TEMPO and PROB groups as forecasts, not the weather now
+- Fixed: VR takes typing after pressing Enter in V1
+
+1.4.2
+- Fixed: The EFB screen takes clicks on every setup
+- Fixed: The EFB is added to the Falcon with the plugin in X-Plane's own plugins folder
+- Fixed: The EFB clasps and mount are black
+
+1.4.1
+- Changed: Better performance with the EFB on (miniscule effect, but good courtesy)
+- Changed: Checklists scroll along with the item being called
+- Fixed: Wing lights go on before takeoff and off above 18,000 ft
+
+1.4
+- Added: EFB! The plugin now has its own EFB on the captain's side ledge in the 3D cockpit (X-Plane 12.1 or later). Turn it on in Settings > EFB, then reload the aircraft once
+    - Stows away in the seat pocket, click it in the pocket to bring it back
+    - Turn it on its side for a wider landscape layout
+    - Type straight into it, no need for the floating window
+    - Brightness slider, and the screen dims with the cockpit lighting at night
+    - Previous page, Flight page, next page and screen on/off buttons
+    - Window button to pop up the normal floating window
+- Added: Time compression in cruise: Off, 2x, 3x or 4x while level in cruise. Goes back to 1x for step climbs, near top of descent, before a pause and while the crew is working (Settings > Time compression)
+- Added: First officer turns the wing lights on before takeoff, off above 18,000 ft and back on below it
+- Added: Flight progress shows your upcoming auto step climbs
+- Changed: Next climb says why a climb is waiting, like "Step climb to FL410 once lighter" or "FL410 is above the ceiling"
+- Changed: After takeoff checklist is offered once more if it hasn't been run
+- Changed: Time compression always goes back to 1x for step climbs, so the separate "1x for climbs" switch is gone
+- Fixed: Clicks register every time, Mac trackpads included
+- Fixed: Long text fits its space
+- Fixed: The Log shows only this flight's ATC calls
+
+1.3
+- Added: macOS and Linux versions
+- Added: Approach briefing button on the Flight page, so you can call your approach brief whenever
+- Added: Runway dropdown for the takeoff and approach briefings: click a briefing button to pick the runway, then Brief now
+- Added: Italian, Dutch and Scandinavian voices
+- Changed: Approach briefing is offered about 15 minutes before top of descent
+- Changed: New default captain and first officer voices
+- Fixed: "Speed" on final is called only when off speed
+- Removed: The first officer's "One thousand" call on final, which clashed with the Falcon's own GPWS call
+
+1.2
+- Added: Weather page: enter your own departure, destination, alternate or any other airport
+- Added: Copy and paste in text boxes
+- Changed: Takeoff briefing button next to the V-speeds says "Takeoff briefing"
+- Changed: Settings page reorganized
+- Fixed: Menus near the edge of the window can be clicked
+- Fixed: The window draws and clicks properly on multi-monitor setups
+- Fixed: X-Plane keys keep working after clicking in the window
+- Fixed: The mouse wheel over the window's clear edge reaches the cockpit
+- Fixed: The window stays within the screen's height
+- Fixed: Flight progress keeps recording while the window is hidden
+- Fixed: "One thousand" is called with the gear still up
+- Fixed: "Spoilers" and "Reverse" are called once after a bounce
+- Fixed: "Sixty knots" is called every time
+- Fixed: "Localizer alive" is called as the localizer comes alive
+- Fixed: The approach briefing uses the latest weather
+- Fixed: The seatbelt call in turbulence is made once
+
+1.1.1
+- Fixed: The window opens normally with the Falcon after using Pop out
+- Fixed: The Flight page shows without an error box
+- Removed: Pop out window, for now
+
+1.1
+- Added: Takeoff briefing after the before start checklist, and approach briefing as the descent begins: runway, flaps, speeds, altitudes and weather
+- Added: Takeoff briefing button next to the V-speeds, use it any time
+- Added: Callouts: V2 plus ten, one thousand to go, localizer alive, glideslope alive, stable at 1,000 and 500 ft, spoilers, reverse, sixty knots
+- Added: First officer turns the seatbelt signs on in turbulence, and off once it's smooth
+- Added: First officer turns the taxi light on with the gear
+- Added: Crew waits while you're talking on SayIntentions
+- Added: Window opens the Checklist tab when a checklist starts (can be turned off in Settings)
+- Added: Window can be dragged from the bottom edge
+- Added: V1 and VR boxes show red until they're entered
+- Changed: Briefing runway comes from the FMS first, then SayIntentions, then SimBrief
+- Changed: Asian voices split into Chinese and Southeast Asian
+- Changed: All voices re-recorded with clearer numbers and pronunciation
+- Changed: ATC log easier to read
+- Fixed: The window stays on screen
+- Fixed: "Speed" on approach is called only when off speed
+
+1.0
+- Initial public release
