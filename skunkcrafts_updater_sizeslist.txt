@@ -1,9 +1,9 @@
 64/lin.xpl|6985320
 64/mac.xpl|8496344
 64/win.xpl|3790336
-Changelog.pdf|148653
-changelog.txt|11719
-LICENSE.txt|1207
+Changelog.pdf|148037
+changelog.txt|11677
+LICENSE.txt|1238
 tablet/AviTab.json|134
 tablet/avitab_panel.png|6489
 tablet/fa8x_tablet.dds|5592560

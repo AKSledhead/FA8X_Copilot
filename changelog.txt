@@ -1,5 +1,4 @@
 1.5.11
-- Changed: Rebranded under Magnolia Aero.
 - Fixed: Minor Fixes
 
 1.5.10
