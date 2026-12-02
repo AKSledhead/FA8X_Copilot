@@ -1,3 +1,7 @@
+1.6.1
+- Fixed: Brightness and Window were missing on the upright EFB
+- Fixed: Minor Fixes
+
 1.6
 - Added: Voice commands (work in progress). Off by default.
 - Changed: FA8X Copilot is now FA8X Crew
