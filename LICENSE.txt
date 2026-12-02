@@ -1,10 +1,10 @@
-FA8X Copilot
+FA8X Crew
 Copyright (c) 2026 Magnolia Aero. All rights reserved.
 Contact: support@magnoliaaero.com
 
-FA8X Copilot is free to download and use. It is licensed to you, not sold.
+FA8X Crew is free to download and use. It is licensed to you, not sold.
 
-You may install FA8X Copilot and use it with X-Plane on your own computers.
+You may install FA8X Crew and use it with X-Plane on your own computers.
 
 You may not, for any purpose, including personal and non-commercial use:
 - copy, share, upload, mirror or redistribute it, in whole or in part, changed or
@@ -21,7 +21,7 @@ Third-party parts: the software, typeface and EFB model listed in
 THIRD_PARTY_NOTICES.txt are under their own licences. Nothing here limits your
 rights under those licences.
 
-FA8X Copilot is provided "as is", without warranty of any kind. Magnolia Aero is not
+FA8X Crew is provided "as is", without warranty of any kind. Magnolia Aero is not
 liable for any claim, damage or loss arising from its use.
 
 Not affiliated with Aerobask, Laminar Research, SimBrief, SayIntentions or

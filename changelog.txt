@@ -1,3 +1,13 @@
+1.6
+- Added: Voice commands (work in progress). Off by default.
+- Changed: FA8X Copilot is now FA8X Crew
+- Changed: Bind your keys and buttons again: search for FA8X Crew
+- Changed: With the EFB on, reload the aircraft once after updating
+- Changed: Report a problem takes your e-mail address for a reply
+- Fixed: The Scandinavian female 1 captain says speeds 114 to 117
+- Fixed: The crew was cut off with the EFB on its side
+- Fixed: Minor Fixes
+
 1.5.12
 - Added: Report a problem, in Settings → Connections
 - Added: Headset radio effect, in Settings → Voices

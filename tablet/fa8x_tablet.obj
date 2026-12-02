@@ -9871,32 +9871,32 @@ IDX	7523
 IDX	7287
 
 ANIM_begin
-	ANIM_hide	0	0.5	fa8x_copilot/tablet_on
+	ANIM_hide	0	0.5	fa8x_crew/tablet_on
 
 			ANIM_begin
 			ANIM_trans	-0.82145	1.34831	2.68907	-0.82145	1.34831	2.68907
 			ANIM_rotate	0	1	0	-24.820532	-24.820532
 			ANIM_rotate	0	0	-1	-14.908935	-14.908935
 			ANIM_rotate	1	0	0	90.331953	90.331953
-			ANIM_rotate_begin	0	1	-0	fa8x_copilot/tablet_state[3]
+			ANIM_rotate_begin	0	1	-0	fa8x_crew/tablet_state[3]
 			ANIM_rotate_key	-33	-33.000076
 			ANIM_rotate_key	0	0
 			ANIM_rotate_key	33	33.000076
 			ANIM_rotate_end
 				ANIM_begin
-				ANIM_rotate_begin	0	0	-1	fa8x_copilot/tablet_state[2]
+				ANIM_rotate_begin	0	0	-1	fa8x_crew/tablet_state[2]
 				ANIM_rotate_key	-33	-33.000076
 				ANIM_rotate_key	0	0
 				ANIM_rotate_key	33	33.000076
 				ANIM_rotate_end
 					ANIM_begin
-					ANIM_rotate_begin	1	0	-0	fa8x_copilot/tablet_state[1]
+					ANIM_rotate_begin	1	0	-0	fa8x_crew/tablet_state[1]
 					ANIM_rotate_key	-90	-90.000207
 					ANIM_rotate_key	0	0
 					ANIM_rotate_key	90	90.000207
 					ANIM_rotate_end
 						ANIM_begin
-						ANIM_hide	0.5	1	fa8x_copilot/tablet_state[0]
+						ANIM_hide	0.5	1	fa8x_crew/tablet_state[0]
 							TRIS	0 2892
 							TRIS	12459 102
 							TRIS	12561 2388
@@ -9909,17 +9909,17 @@ ANIM_begin
 				ANIM_end
 			ANIM_end
 			ANIM_begin
-			ANIM_hide	0.5	1	fa8x_copilot/tablet_state[0]
+			ANIM_hide	0.5	1	fa8x_crew/tablet_state[0]
 				TRIS	2892 666
 				TRIS	3558 705
 				TRIS	4263 456
 			ANIM_end
 		ANIM_begin
-		ANIM_hide	0	0.49900001	fa8x_copilot/tablet_state[0]
+		ANIM_hide	0	0.49900001	fa8x_crew/tablet_state[0]
 			TRIS	4719 2892
 			TRIS	7611 102
 			TRIS	7713 2388
 			TRIS	10101 2358
 		ANIM_end
 ANIM_end
-# FA8X Copilot captain's tablet: the body (tools/tablet_assets.py). Model: Generic Tablet by BK, EUPL v1.2
+# FA8X Crew captain's tablet: the body (tools/tablet_assets.py). Model: Generic Tablet by BK, EUPL v1.2

@@ -1,8 +1,8 @@
-FA8X Copilot - the EFB
+FA8X Crew - the EFB
 
 The EFB model is the "Generic Tablet" by BK (RandomUser), 2024, from
 https://forums.x-plane.org/files/file/97877-generic-tablet-object-for-avitab-or-a-custom-efb/
-licensed under the EUPL v1.2 (https://eupl.eu/1.2/en/). Changed for the FA8X Copilot: placed on the
+licensed under the EUPL v1.2 (https://eupl.eu/1.2/en/). Changed for the FA8X Crew: placed on the
 Falcon 8X's captain side ledge, a stowed copy in the pocket by the seat, the plugin's own screen and
 controls in place of AviTab and xlua.
 

@@ -1,4 +1,4 @@
-# FA8X Copilot captain's tablet: click zones and screen, merged into the cockpit object by the plugin
+# FA8X Crew captain's tablet: click zones and screen, merged into the cockpit object by the plugin
 # (tools/tablet_assets.py). Model: Generic Tablet by BK, EUPL v1.2
 POINT_COUNTS	122	0	0	300
 
@@ -175,69 +175,69 @@ IDX	121
 IDX	120
 
 ANIM_begin
-	ANIM_hide	0	0.5	fa8x_copilot/tablet_on
+	ANIM_hide	0	0.5	fa8x_crew/tablet_on
 
 			ANIM_begin
-			ANIM_hide	0.5	1	fa8x_copilot/tablet_state[0]
+			ANIM_hide	0.5	1	fa8x_crew/tablet_state[0]
 				ANIM_begin
 				ANIM_trans	-0.82145	1.34831	2.68907	-0.82145	1.34831	2.68907
 				ANIM_rotate	0	1	0	-24.820532	-24.820532
 				ANIM_rotate	0	0	-1	-14.908935	-14.908935
 				ANIM_rotate	1	0	0	90.331953	90.331953
-				ANIM_rotate_begin	0	1	-0	fa8x_copilot/tablet_state[3]
+				ANIM_rotate_begin	0	1	-0	fa8x_crew/tablet_state[3]
 				ANIM_rotate_key	-33	-33.000076
 				ANIM_rotate_key	0	0
 				ANIM_rotate_key	33	33.000076
 				ANIM_rotate_end
 					ANIM_begin
-					ANIM_rotate_begin	0	0	-1	fa8x_copilot/tablet_state[2]
+					ANIM_rotate_begin	0	0	-1	fa8x_crew/tablet_state[2]
 					ANIM_rotate_key	-33	-33.000076
 					ANIM_rotate_key	0	0
 					ANIM_rotate_key	33	33.000076
 					ANIM_rotate_end
 						ANIM_begin
-						ANIM_rotate_begin	1	0	-0	fa8x_copilot/tablet_state[1]
+						ANIM_rotate_begin	1	0	-0	fa8x_crew/tablet_state[1]
 						ANIM_rotate_key	-90	-90.000207
 						ANIM_rotate_key	0	0
 						ANIM_rotate_key	90	90.000207
 						ANIM_rotate_end
 							ATTR_draw_disable
-							ATTR_manip_command	hand	fa8x_copilot/tablet_prev	Previous page
+							ATTR_manip_command	hand	fa8x_crew/tablet_prev	Previous page
 							TRIS	0 6
-							ATTR_manip_command	hand	fa8x_copilot/tablet_home	Flight page
+							ATTR_manip_command	hand	fa8x_crew/tablet_home	Flight page
 							TRIS	6 6
-							ATTR_manip_command	hand	fa8x_copilot/tablet_next	Next page
+							ATTR_manip_command	hand	fa8x_crew/tablet_next	Next page
 							TRIS	12 6
-							ATTR_manip_command	hand	fa8x_copilot/tablet_power	Screen on or off
+							ATTR_manip_command	hand	fa8x_crew/tablet_power	Screen on or off
 							TRIS	18 6
-							ATTR_manip_command	hand	fa8x_copilot/tablet_toggle	Put the EFB away
+							ATTR_manip_command	hand	fa8x_crew/tablet_toggle	Put the EFB away
 							TRIS	24 6
-							ATTR_manip_drag_xy	four_arrows	1000.000	1000.000	-33.000	33.000	-90.000	90.000	fa8x_copilot/tablet_state[3]	fa8x_copilot/tablet_state[1]	Turn the EFB
+							ATTR_manip_drag_xy	four_arrows	1000.000	1000.000	-33.000	33.000	-90.000	90.000	fa8x_crew/tablet_state[3]	fa8x_crew/tablet_state[1]	Turn the EFB
 							TRIS	30 36
-							ATTR_manip_drag_xy	four_arrows	1000.000	1000.000	-33.000	33.000	90.000	-90.000	fa8x_copilot/tablet_state[3]	fa8x_copilot/tablet_state[1]	Turn the EFB
+							ATTR_manip_drag_xy	four_arrows	1000.000	1000.000	-33.000	33.000	90.000	-90.000	fa8x_crew/tablet_state[3]	fa8x_crew/tablet_state[1]	Turn the EFB
 							TRIS	66 36
-							ATTR_manip_drag_xy	four_arrows	1000.000	1000.000	-33.000	33.000	33.000	-33.000	fa8x_copilot/tablet_state[3]	fa8x_copilot/tablet_state[2]	Turn the EFB
+							ATTR_manip_drag_xy	four_arrows	1000.000	1000.000	-33.000	33.000	33.000	-33.000	fa8x_crew/tablet_state[3]	fa8x_crew/tablet_state[2]	Turn the EFB
 							TRIS	102 36
 							TRIS	138 36
 							ATTR_draw_enable
-							ATTR_manip_device	button	FA8X_Copilot_EFB
-							ATTR_cockpit_device	FA8X_Copilot_EFB	1	31	1
+							ATTR_manip_device	button	FA8X_Crew_EFB
+							ATTR_cockpit_device	FA8X_Crew_EFB	1	31	1
 							TRIS	246 36
 							ATTR_manip_none
 							ATTR_cockpit
 							ANIM_begin
-							ANIM_hide	0	0.5	fa8x_copilot/tablet_avitab
+							ANIM_hide	0	0.5	fa8x_crew/tablet_avitab
 								ANIM_begin
-								ANIM_hide	-90	-45	fa8x_copilot/tablet_state[1]
-								ANIM_hide	45	90	fa8x_copilot/tablet_state[1]
+								ANIM_hide	-90	-45	fa8x_crew/tablet_state[1]
+								ANIM_hide	45	90	fa8x_crew/tablet_state[1]
 								TRIS	282	6
 								ANIM_end
 								ANIM_begin
-								ANIM_hide	-90	44.99	fa8x_copilot/tablet_state[1]
+								ANIM_hide	-90	44.99	fa8x_crew/tablet_state[1]
 								TRIS	288	6
 								ANIM_end
 								ANIM_begin
-								ANIM_hide	-44.99	90	fa8x_copilot/tablet_state[1]
+								ANIM_hide	-44.99	90	fa8x_crew/tablet_state[1]
 								TRIS	294	6
 								ANIM_end
 							ANIM_end
@@ -247,16 +247,16 @@ ANIM_begin
 				ANIM_end
 			ANIM_end
 			ANIM_begin
-			ANIM_hide	0.5	1	fa8x_copilot/tablet_state[0]
+			ANIM_hide	0.5	1	fa8x_crew/tablet_state[0]
 				ATTR_draw_disable
 				ATTR_no_cockpit
-				ATTR_manip_command	hand	fa8x_copilot/tablet_toggle	Take out or put away the EFB
+				ATTR_manip_command	hand	fa8x_crew/tablet_toggle	Take out or put away the EFB
 				TRIS	210 36
 			ANIM_end
 		ANIM_begin
-		ANIM_hide	0	0.49900001	fa8x_copilot/tablet_state[0]
+		ANIM_hide	0	0.49900001	fa8x_crew/tablet_state[0]
 		ATTR_manip_none
-			ATTR_manip_command	hand	fa8x_copilot/tablet_toggle	Take out the EFB
+			ATTR_manip_command	hand	fa8x_crew/tablet_toggle	Take out the EFB
 			TRIS	174 36
 		ANIM_end
 ANIM_end
