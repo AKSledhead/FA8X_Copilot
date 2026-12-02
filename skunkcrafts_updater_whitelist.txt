@@ -3,7 +3,7 @@
 64/win.xpl|3541296172
 Changelog.pdf|825583310
 changelog.txt|2405520736
-LICENSE.txt|71284916
+LICENSE.txt|2305962870
 speech/lin/libvosk.so|2841509028
 speech/mac/libvosk.dylib|657540053
 speech/model/am/final.mdl|2735472623
