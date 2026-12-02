@@ -1,3 +1,8 @@
+1.5.12
+- Added: Report a problem, in Settings → Connections
+- Added: Headset radio effect, in Settings → Voices
+- Fixed: Minor Fixes
+
 1.5.11
 - Fixed: Minor Fixes
 
