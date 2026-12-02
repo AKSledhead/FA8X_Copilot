@@ -1,4 +1,7 @@
 1.6.1
+- Added: The first officer starts and stops the ET timer
+- Changed: Answer checklists takes answers in your own words
+- Changed: List of commands is ordered by phase of flight
 - Fixed: Brightness and Window were missing on the upright EFB
 - Fixed: Minor Fixes
 
