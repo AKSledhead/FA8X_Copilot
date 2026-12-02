@@ -3,7 +3,7 @@
 64/win.xpl|3865600
 Changelog.pdf|530506
 changelog.txt|11815
-LICENSE.txt|1238
+LICENSE.txt|1241
 tablet/AviTab.json|134
 tablet/avitab_panel.png|6489
 tablet/fa8x_tablet.dds|5592560
