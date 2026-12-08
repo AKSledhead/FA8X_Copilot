@@ -1,6 +1,6 @@
 64/lin.xpl|7216848
 64/mac.xpl|8967336
-64/win.xpl|3960320
+64/win.xpl|5422592
 Changelog.pdf|534561
 changelog.txt|12530
 LICENSE.txt|1250
@@ -32,7 +32,7 @@ tablet/fa8x_tablet_cockpit.obj|13404
 tablet/fa8x_tablet_LIT.dds|5592560
 tablet/fa8x_tablet_NRM.png|1931979
 tablet/README.txt|728
-THIRD_PARTY_NOTICES.txt|84008
+THIRD_PARTY_NOTICES.txt|86164
 voice/american/female_1/lines.pak|5295573
 voice/american/female_1/voice.txt|24
 voice/american/female_2/lines.pak|5008413

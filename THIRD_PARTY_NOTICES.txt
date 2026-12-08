@@ -1,4 +1,4 @@
-﻿FA8X Crew uses the following third-party software.
+FA8X Crew uses the following third-party software.
 
 ------------------------------------------------------------------------
 Dear ImGui  https://github.com/ocornut/imgui
@@ -122,7 +122,7 @@ SOFTWARE.
 ------------------------------------------------------------------------
 Inter typeface  https://github.com/rsms/inter
 ------------------------------------------------------------------------
-Built into win.xpl.
+Built into the plugin (win.xpl, mac.xpl, lin.xpl).
 
 Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
@@ -222,10 +222,11 @@ Generic Tablet  by BK (RandomUser), 2024
 https://forums.x-plane.org/files/file/97877-generic-tablet-object-for-avitab-or-a-custom-efb/
 ------------------------------------------------------------------------
 The EFB (FA8X_Crew\tablet: its model, click zones and textures) is based on the
-Generic Tablet, licensed under the European Union Public Licence v1.2. Changed for
-FA8X Crew: placed on the Falcon 8X's captain side ledge with a stowed copy in the
-seat pocket, the plugin's own screen and controls, a black body and mount, and a matte
-ball joint. These files are available under the same licence.
+Generic Tablet, licensed under the European Union Public Licence v1.2. Modified
+November 2026 for FA8X Crew: placed on the Falcon 8X's captain side ledge with a
+stowed copy in the seat pocket, the plugin's own screen and controls, a black body
+and mount, and a matte ball joint. These files and their source are available under
+the same licence.
 
 EUROPEAN UNION PUBLIC LICENCE v. 1.2
 EUPL © the European Union 2007, 2016
@@ -419,10 +420,27 @@ covered Source Code from exclusive appropriation.
 All other changes or additions to this Appendix require the production of a new EUPL version.
 
 ------------------------------------------------------------------------
+whisper.cpp and Optional International Speech Model Weights
+------------------------------------------------------------------------
+Components: whisper.cpp (compiled CPU-only into win.xpl, mac.xpl, lin.xpl) and Optional International Speech Model Weights
+Copyright (c) 2023-2026 Georgi Gerganov and Contributors
+Optional International Speech Model Weights: Copyright (c) 2022 OpenAI
+Licence: MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+------------------------------------------------------------------------
 Vosk 0.3.45 (Windows, Linux), 0.3.42 (Mac)  https://github.com/alphacep/vosk-api
 vosk-model-small-en-us-0.15  https://alphacephei.com/vosk/models
 ------------------------------------------------------------------------
-The speech engine for voice commands (FA8X_Copilot\speech), unchanged.
+The speech engine for voice commands (FA8X_Crew\speech):
+- libvosk.so (Linux), libvosk.dylib (macOS), and vosk-model-small-en-us-0.15 are unchanged.
+- libvosk.dll (Windows) was modified November 2026 for FA8X Crew: its PE import table was
+  updated so it loads FA8X Crew's privately named MinGW-w64 runtime DLLs below rather than
+  any other add-on's copy.
 Copyright 2019-2022 Alpha Cephei Inc. Model copyright 2020 Alpha Cephei Inc.
 Licensed under the Apache License, Version 2.0 (below).
 
@@ -435,12 +453,16 @@ libvosk includes:
 - OpenBLAS (Windows and Linux)  https://github.com/OpenMathLib/OpenBLAS  (below)
 
 On Windows libvosk comes with the MinGW-w64 runtime: libstdc++-6.dll and
-libgcc_s_seh-1.dll (GCC, https://gcc.gnu.org, GNU General Public License version 3
-with the GCC Runtime Library Exception; source at https://gcc.gnu.org/git.html) and
+libgcc_s_seh-1.dll (GCC 10-posix 20210110, https://gcc.gnu.org, GNU General Public
+License version 3 with the GCC Runtime Library Exception; upstream source at
+https://gcc.gnu.org/git.html and https://github.com/alphacep/vosk-api/releases) and
 libwinpthread-1.dll (mingw-w64 winpthreads, https://www.mingw-w64.org, MIT License).
-Changed for FA8X Copilot: renamed fa8x_stdcpp.dll, fa8x_gcc_s_seh.dll and
-fa8x_winpthread.dll, and the names they and libvosk.dll load each other by changed to
-match, so they can't be mixed up with another add-on's copies. Nothing else changed.
+Modified November 2026 for FA8X Crew: renamed fa8x_stdcpp.dll, fa8x_gcc_s_seh.dll and
+fa8x_winpthread.dll, and the PE export/import names they and libvosk.dll reference each
+other by were updated to match, so they cannot conflict with another add-on's copies.
+Nothing else was changed. Corresponding source for the GCC 10-posix runtime and the
+renaming script (vosk_private_runtime.py) are available on request from Magnolia Aero
+for at least three years under GPLv3 Section 6.
 
 
                                  Apache License
@@ -1526,4 +1548,3 @@ DEALINGS IN THE SOFTWARE.
  * OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED
  * OF THE POSSIBILITY OF SUCH DAMAGE.
  */
-
