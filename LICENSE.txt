@@ -14,8 +14,8 @@ You may not, for any purpose, including personal and non-commercial use:
 - decompile, disassemble or reverse engineer it, except where the law allows this;
 - sell or rent it, or include it in another product or package.
 
-Download it only from magnoliaaero.com or the x-plane.org library, or update it
-through the SkunkCrafts Updater.
+Download and update FA8X Crew only through Magnolia Aero Hub at magnoliaaero.com
+(or an official Magnolia Aero distribution channel).
 
 Third-party parts: the software, typeface and EFB model listed in
 THIRD_PARTY_NOTICES.txt are under their own licences. Nothing here limits your

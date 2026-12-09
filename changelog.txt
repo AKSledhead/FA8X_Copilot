@@ -1,3 +1,11 @@
+1.6.2
+- Added: Captain voice and First officer voice pickers in Settings -> Voices
+- Added: Studio badge on voice packs based on real human recordings
+- Added: Optional International accent speech pack support via Magnolia Aero Hub (Settings -> Voices -> Speech recognition)
+- Changed: Takeoff and approach briefings now show as one steady paragraph while the captain speaks instead of flashing single lines
+- Changed: Updates, changelogs, and voice recording tools are now handled through Magnolia Aero Hub (removed the in-plugin update banner)
+- Fixed: Cabin altitude warning no longer triggers early when departing or arriving at high-elevation airports such as Quito, Bogota, Telluride, or La Paz
+
 1.6.1
 - Added: The first officer starts and stops the ET timer
 - Changed: Answer checklists takes answers in your own words
