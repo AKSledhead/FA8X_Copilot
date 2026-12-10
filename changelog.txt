@@ -1,3 +1,8 @@
+1.6.3
+- Fixed: The cockpit EFB now appears reliably on launch without needing to toggle EFB off and on or reload the aircraft every session
+- Fixed: Improved compatibility when other Falcon 8X mods (such as 8X Cabin Enhancement) also modify the cockpit file
+- Added: Notice bar if FA8X Crew is installed inside the Falcon 8X plugins folder instead of Resources -> plugins -> FA8X_Crew
+
 1.6.2
 - Added: Captain voice and First officer voice pickers in Settings -> Voices
 - Added: Studio badge on voice packs based on real human recordings
