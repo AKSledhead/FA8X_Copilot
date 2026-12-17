@@ -1,3 +1,7 @@
+1.6.4
+- Changed: Upgraded the default American male 1 captain and first officer voice packs to full Studio recordings (based on real human recordings for natural cockpit pacing and inflection)
+- Fixed: The Before Takeoff checklist and taxi flap reminder now pick up SF1 takeoff flaps cleanly when you select SF1 in the Falcon 8X Takeoff Data page
+
 1.6.3
 - Fixed: The cockpit EFB now appears reliably on launch without needing to toggle EFB off and on or reload the aircraft every session
 - Fixed: Improved compatibility when other Falcon 8X mods (such as 8X Cabin Enhancement) also modify the cockpit file

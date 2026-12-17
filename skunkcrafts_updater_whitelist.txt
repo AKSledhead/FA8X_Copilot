@@ -1,7 +1,7 @@
-64/lin.xpl|276662633
-64/mac.xpl|183022711
-64/win.xpl|1933377315
-changelog.txt|2745465163
+64/lin.xpl|4252677584
+64/mac.xpl|2025940256
+64/win.xpl|1113142297
+changelog.txt|319984033
 LICENSE.txt|787480412
 speech/lin/libvosk.so|2841509028
 speech/mac/libvosk.dylib|657540053
@@ -66,10 +66,10 @@ voice/chinese/female_1/lines.pak|2269281946
 voice/chinese/female_1/voice.txt|1488087106
 voice/chinese/male_1/lines.pak|1584794116
 voice/chinese/male_1/voice.txt|1987053596
-voice/default/captain/lines.pak|4194893785
-voice/default/captain/voice.txt|1805814786
-voice/default/first_officer/lines.pak|1614940916
-voice/default/first_officer/voice.txt|1805814786
+voice/default/captain/lines.pak|2864196207
+voice/default/captain/voice.txt|2638077315
+voice/default/first_officer/lines.pak|4214364820
+voice/default/first_officer/voice.txt|2638077315
 voice/dutch/female_1/lines.pak|3277932642
 voice/dutch/female_1/voice.txt|2432306299
 voice/dutch/female_2/lines.pak|1259862283
