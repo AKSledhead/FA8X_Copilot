@@ -1,3 +1,9 @@
+1.7.0
+- Added: BeyondATC support under Settings -> Connections for active departure and arrival ATIS, METAR, transition levels, and runway briefings
+- Added: Optional BeyondATC CPDLC and PDC support under Settings -> Connections for pre-departure clearances, automatic step climb requests, and frequency handoff replies on the Flight page
+- Added: Standardized single-key progression commands in X-Plane key bindings ("FA8X Crew - next crew step / checklist", "FA8X Crew - confirm current checklist item", and "FA8X Crew - start engines") with debounce and arrival-ramp safety guardrails
+- Changed: Updated the pilot manuals to the clean white-page layout
+
 1.6.4
 - Changed: Upgraded the default American male 1 captain and first officer voice packs to full Studio recordings (based on real human recordings for natural cockpit pacing and inflection)
 - Fixed: The Before Takeoff checklist and taxi flap reminder now pick up SF1 takeoff flaps cleanly when you select SF1 in the Falcon 8X Takeoff Data page
